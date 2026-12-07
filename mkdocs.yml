@@ -1,6 +1,6 @@
 site_name: ZigStar UZG
 site_author: ZigStar
-site_url: https://zig-star.com
+site_url: https://uzg.zig-star.com
 site_description: UZG-01 Universal Zigbee Gateway - Zigbee over Ethernet, PoE, USB and Wi-Fi for Zigbee2MQTT and ZHA. Manual, firmware and support.
 repo_url: https://github.com/mercenaruss/uzg-firmware
 repo_name: ZigStar UZG
