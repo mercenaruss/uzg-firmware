@@ -1,0 +1,38 @@
+{
+    "yaml.schemas": {
+      "https://squidfunk.github.io/mkdocs-material/schema.json": "mkdocs.yml"
+    },
+    "yaml.customTags": [ 
+      "!ENV scalar",
+      "!ENV sequence",
+      "tag:yaml.org,2002:python/name:materialx.emoji.to_svg",
+      "tag:yaml.org,2002:python/name:materialx.emoji.twemoji",
+      "tag:yaml.org,2002:python/name:pymdownx.superfences.fence_code_format"
+    ],
+    "cSpell.words": [
+        "Autoboot",
+        "Autodiscovery",
+        "bootloader",
+        "btproxy",
+        "CHIPSET'S",
+        "ESPHOME",
+        "Espressif",
+        "Esspressif",
+        "fontawesome",
+        "glightbox",
+        "javascripts",
+        "Koenkk",
+        "LEDS",
+        "Lifehacks",
+        "nocookie",
+        "Olizig",
+        "Opensource",
+        "pinouts",
+        "snipcart",
+        "UART",
+        "webinstall",
+        "Zigbee",
+        "ZIGSTAR"
+    ]
+  }
+  

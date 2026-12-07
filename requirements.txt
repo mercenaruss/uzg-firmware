@@ -1,0 +1,3 @@
+# Zensical builds the site (reads mkdocs.yml). Plugins such as tags, search,
+# privacy, minify, glightbox and git-revision-date-localized are built in.
+zensical>=0.1.4

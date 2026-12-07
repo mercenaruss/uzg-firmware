@@ -1,0 +1,121 @@
+{#-
+  This file was automatically generated - do not edit
+-#}
+{% extends "main.html" %}
+{% block tabs %}
+  {{ super() }}
+  <style>.md-header{position:initial}.md-main__inner{margin:20}.md-content{display:none}@media screen and (min-width:60em){.md-sidebar--secondary{display:none}}@media screen and (min-width:76.25em){.md-sidebar--primary{display:none}}</style>
+  <section class="mdx-container">
+    <div class="md-grid md-typeset">
+      <div class="mdx-hero">
+        <div class="mdx-hero__image">
+          <img src="{{ 'assets/images/uzg01.webp' | url }}" alt="UZG-01 Universal Zigbee Gateway" width="900" height="600" draggable="false">
+        </div>
+        <div class="mdx-hero__content">
+          <h1>UZG-01 - Universal Zigbee Gateway</h1>
+          <p>{{ config.site_description }}</p>
+          <a href="{{ 'product/' | url }}" title="Product" class="md-button md-button--primary">
+            Product info
+          </a>
+          <a href="{{ 'getting-started/' | url }}" title="Getting Started" class="md-button">
+            Get started
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="home-section md-typeset">
+    <div class="md-grid">
+      <h2>Start here</h2>
+      <div class="home-grid home-grid--4 home-grid--stack">
+        <a class="home-card" href="{{ 'getting-started/' | url }}">
+          <span class="home-card__kicker">1</span>
+          <h3>Get started</h3>
+          <p>What is in the box, how to power the device and what the LEDs mean.</p>
+          <span class="home-card__link">Getting Started &rarr;</span>
+        </a>
+        <a class="home-card" href="{{ 'installation/' | url }}">
+          <span class="home-card__kicker">2</span>
+          <h3>Connect it</h3>
+          <p>Set up Zigbee2MQTT or ZHA over Ethernet or USB.</p>
+          <span class="home-card__link">Installation &rarr;</span>
+        </a>
+        <a class="home-card" href="{{ 'flashing-and-updating/' | url }}">
+          <span class="home-card__kicker">3</span>
+          <h3>Update firmware</h3>
+          <p>Update the ESP32 and the Zigbee chip over LAN, Internet or USB.</p>
+          <span class="home-card__link">Flashing &amp; Updating &rarr;</span>
+        </a>
+        <a class="home-card" href="{{ 'support/' | url }}">
+          <span class="home-card__kicker">4</span>
+          <h3>Get help</h3>
+          <p>Troubleshooting, support tickets, chat, Telegram and Discord.</p>
+          <span class="home-card__link">Support &rarr;</span>
+        </a>
+      </div>
+
+      <h2>Why UZG-01</h2>
+      <div class="home-grid home-grid--3">
+        <div class="home-card home-card--static">
+          <h3>Power it your way</h3>
+          <p>USB-C or PoE 802.3af. Optical isolation lets you connect USB and Ethernet/PoE at the same time.</p>
+        </div>
+        <div class="home-card home-card--static">
+          <h3>Zigbee over LAN, USB and Wi-Fi</h3>
+          <p>Works as a Zigbee adapter for Zigbee2MQTT and ZHA, locally or from another location.</p>
+        </div>
+        <div class="home-card home-card--static">
+          <h3>Powerful Zigbee radio</h3>
+          <p>TI CC2652P7 in hardware v0.2+ with support for up to 300 Zigbee devices.</p>
+        </div>
+        <div class="home-card home-card--static">
+          <h3>Coordinator or router</h3>
+          <p>Switch the working mode with a button press or from the web interface.</p>
+        </div>
+        <div class="home-card home-card--static">
+          <h3>Update remotely</h3>
+          <p>Update ESP32 and Zigbee firmware over LAN, over the Internet or via USB.</p>
+        </div>
+        <div class="home-card home-card--static">
+          <h3>Open source</h3>
+          <p>Open-source firmware, DIY pinouts and a compact 73 x 72 x 27 mm case in black or white.</p>
+        </div>
+      </div>
+
+      <div class="home-feature">
+        <img src="{{ 'assets/images/thumbs/uzg-01.webp' | url }}" alt="UZG-01 gateway with antenna" width="420" height="280" loading="lazy">
+        <div>
+          <span class="home-feature__badge">Plug &amp; play</span>
+          <h2>Ready to use, pre-flashed</h2>
+          <p>Connect power and network, add it to Zigbee2MQTT or ZHA, and you are done. Also works as an ESPHome Bluetooth proxy.</p>
+          <a class="md-button md-button--primary" href="https://www.elecrow.com/zigstar-uzg-01-universal-zigbee-gateway.html" target="_blank" rel="noopener">Buy on Elecrow</a>
+          <a class="md-button" href="{{ 'product/' | url }}">Product details</a>
+        </div>
+      </div>
+    </div>
+  </section>
+{% endblock %}
+{% block content %}{% endblock %}
+{% block footer %}
+
+<footer class="md-footer">
+  <!-- Further information -->
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      {% include "partials/copyright.html" %}
+      <nav class="md-footer-links" aria-label="Legal and contact">
+        <a href="{{ 'about/' | url }}">Contact</a>
+        <a href="{{ 'privacy/' | url }}">Privacy</a>
+        <a href="{{ 'terms/' | url }}">Sale Terms</a>
+        <a href="{{ 'return-policy/' | url }}">Return Policy</a>
+        <a href="{{ 'cancellation-policy/' | url }}">Cancellation Policy</a>
+      </nav>
+      <!-- Social links -->
+      {% if config.extra.social %}
+        {% include "partials/social.html" %}
+      {% endif %}
+    </div>
+  </div>
+</footer>
+
+{% endblock %}
