@@ -29,10 +29,12 @@ jobs:
         id: lychee
         uses: lycheeverse/lychee-action@v2
         with:
+          # xzg.local only resolves on the owner's own network.
           args: >-
             --no-progress --max-retries 2 --timeout 20
             --accept 200,206,403,429
             --exclude 'zigstargw\.local' --exclude 'uzg-01\.local' --exclude 'localhost' --exclude '127\.0\.0\.1'
+            --exclude 'xzg\.local'
             --root-dir "${{ github.workspace }}/site"
             './site/**/*.html'
           fail: false
